@@ -13,7 +13,7 @@
 
 
 
-
+# BLACK BOX
 ![BLACK BOX](https://github.com/G-division-2019-2020-odd/Repo-06/blob/master/Untitled.jpg)
 # MAIN FUNCTIONS OF THE SYSTEM
 Protection:
@@ -32,5 +32,7 @@ Promotion:
 Companies use attractive colours, logos, symbols and captions to promote the product that can influence customer purchase decision.
 
 
+# GLASS BOX
 
+![GLASS BOX REPRESENTATION](https://github.com/G-division-2019-2020-odd/Repo-06/blob/master/glass%20box.jpg)
 
