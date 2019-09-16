@@ -36,3 +36,6 @@ Companies use attractive colours, logos, symbols and captions to promote the pro
 
 ![GLASS BOX REPRESENTATION](https://github.com/G-division-2019-2020-odd/Repo-06/blob/master/glass%20box.jpg)
 
+
+# MORPHOLOGICAL CHART
+![MORPHOLOGICAL CHART](https://github.com/G-division-2019-2020-odd/Repo-06/blob/master/MORPHOLOGICAL.jpg)
