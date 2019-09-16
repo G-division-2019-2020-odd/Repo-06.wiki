@@ -31,6 +31,8 @@ The convenience packaging has been devised for foods, household chemicals, drugs
 Promotion:
 Companies use attractive colours, logos, symbols and captions to promote the product that can influence customer purchase decision.
 
+# # FUNCTION TREE
+![FUNCTION](https://github.com/G-division-2019-2020-odd/Repo-06/blob/master/FUNCTIONTREE.jpg)
 
 # GLASS BOX
 
