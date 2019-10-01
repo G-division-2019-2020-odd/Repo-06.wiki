@@ -13,3 +13,4 @@ The machine should not contain power backup and the winding of the plastic wrap 
 
 # PAIR WISE COMPARISION CHART
 ![TWO](https://github.com/G-division-2019-2020-odd/Repo-06/blob/master/lmno.jpg)
+The highest priority is for cost effectiveness
