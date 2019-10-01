@@ -28,6 +28,5 @@ The Carriage Unit Figure 6 provides the carriage unit front view and side view. 
 
 
 steering gear can rotate a certain angle with the carriage moves back and forth. An optimum tension force can be applied in this process, which can be easily measured. It is necessary to generate tension force before resin bath when the composite fibres are well wetted to reduce the damage of composite fibre tow surface.  
-# picture
-#  
+![nj,](https://github.com/G-division-2019-2020-odd/Repo-06/blob/master/5p.jpg)  
 
