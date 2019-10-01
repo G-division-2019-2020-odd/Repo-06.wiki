@@ -8,3 +8,6 @@ The dimension of the machine should be of 2x1x1 in length breadth and height and
 
 # OBJECTIVE
 The machine should be rectangular in shape,the requirement of the customer is that the machine should be cost effective the machine should be portable
+
+# FUNCTIONS
+The machine should not contain power backup and the winding of the plastic wrap should be done in the cylindrical way
