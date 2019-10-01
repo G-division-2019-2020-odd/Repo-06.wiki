@@ -4,3 +4,7 @@ BLACK BOX
 
 FUNCTION TREE
 ![TWO](https://github.com/G-division-2019-2020-odd/Repo-06/blob/master/ABCD.jpg)
+
+
+GLASS BOX
+![THREE](https://github.com/G-division-2019-2020-odd/Repo-06/blob/master/PLMNBV.jpg)
