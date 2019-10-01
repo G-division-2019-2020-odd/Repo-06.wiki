@@ -23,7 +23,7 @@ DESIGN AND SCHEMATIC DIAGRAM
 Schematic layout of a 3-axis filament winding machine can be divided into three main units: the rotation unit, the carriage unit and the control unit. These units are essential elements to develop the 3 axes filament winding machine, which can also refer to more than 3 axes filament winding machine [25-27]. 
 
 The Rotation Unit The rotation unit consists of a 690 mm length of the mandrel, which is held on the horizontal line by two mandrel holders, and a NEMA 17 stepper motor for y-axis rotation movement. Figure 5 illustrates the rotation unit front view. The hollow mandrel diameter is 38 mm, which is made of aluminum alloy material. It is totally adequate for stepper motor y to supply the mandrel rotation torque and speed. Inside the mandrel, an optical steel lever is designed to support the mandrel and the mandrel holders, which can fix on profile accessories. 
-# picture
+![four](https://github.com/G-division-2019-2020-odd/Repo-06/blob/master/4p.jpg)
 The Carriage Unit Figure 6 provides the carriage unit front view and side view. The carriage unit consists of ring steering gear, composite fibres, resin bath, two guide shafts, stepper motor z and stepper motor x with belts, which transfer the velocity by carriage belt holder in carriage basement. Ring Steering gear configuration looks like a ring, which can be properly controlled by stepper motor z when x movement direction is altered. Ring 
 
 
