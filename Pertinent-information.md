@@ -7,7 +7,7 @@ In recent twenty years technique development, many researchers have focused on t
 
 ![one](https://github.com/G-division-2019-2020-odd/Repo-06/blob/master/1P.jpg)
 the main problem in filament winding process is that filament winding machine has high cost, heavy, complex control system and machine structure. The research gap is that Arduino Uno is selected to use in the portable filament winding machine with 3 axes. The aim of this study is to design a 3-axis filament winding machine with inexpensive control system on hardware and software sections. Figure 2 clearly shows research problem statement and objectives, which also can highlight machine structure and control system contributions in filament winding technique. 
-# picture
+![two](https://github.com/G-division-2019-2020-odd/Repo-06/blob/master/2p.jpg)
 Basically, three types of winding patterns: circumferential, helical, and polar winding. The three winding patterns diagram are shown in Figure 4. The circumferential winding is a high helical winding angle that approaches almost 90 degrees. In helical winding, mandrel rotates at a constant speed while the fibre feed carriage transverses back and forth at speed to generate the desired helical winding angle. In polar winding, fibres are wrapped from pole to pole, as the mandrel arm rotates around the longitudinal axis.  
 # picture
 METHODOLOGY 
