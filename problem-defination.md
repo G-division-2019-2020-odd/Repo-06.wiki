@@ -10,3 +10,6 @@ The machine should be rectangular in shape,the requirement of the customer is th
 
 # FUNCTIONS
 The machine should not contain power backup and the winding of the plastic wrap should be done in the cylindrical way and the machine should be user friendly
+
+# PAIR WISE COMPARISION CHART
+![TWO](https://github.com/G-division-2019-2020-odd/Repo-06/blob/master/qwerty1.jpg)
