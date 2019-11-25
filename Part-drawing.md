@@ -14,3 +14,6 @@
 
 # BOLT
 ![BOLT](https://github.com/G-division-2019-2020-odd/Repo-06/blob/master/Screenshot%20(121).png)
+
+# SUPPORTING RODS
+![SUPPORTING](![supporting](https://github.com/G-division-2019-2020-odd/Repo-06/blob/master/Screenshot%20(122).png))
